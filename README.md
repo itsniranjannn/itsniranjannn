@@ -30,11 +30,10 @@
 I build full projects — not tutorials, not to-do lists — by working closely with AI tools (ChatGPT, DeepSeek, Claude, all free web versions, no autonomous agents). I design what a project should do, direct the architecture, and go back and forth with the AI to get working code, then I read through it, debug it, and ship it. I'm still learning to write code independently, and I'm upfront about that — but every project below is real, functional, and something I saw through from idea to a working product.
 
 - 📍 Kathmandu, Nepal
-- 🚀 Three of my projects are **live and hosted** in production (Vercel + Render)
+- 🚀 Some of my projects are **live and hosted** in production (Vercel + Render)
 - 🧩 Spans PHP, JavaScript/React, and Java across e-commerce, media tools, and Android
 - 🎯 Currently working on closing the gap between directing a build and writing one myself
 
-<br/>
 
 <img src="assets/progress.svg" width="100%" alt=""/>
 
