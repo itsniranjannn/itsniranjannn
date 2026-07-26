@@ -1,0 +1,27 @@
+<svg viewBox="0 0 1200 90" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fillgrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="36" y="50" width="699" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="90" rx="10" fill="#10141c"/>
+  <rect x="0.5" y="0.5" width="1199" height="89" rx="9.5" fill="none" stroke="#1f2937" stroke-width="1"/>
+
+  <text x="36" y="32" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="18" fill="#8b98a5"><tspan fill="#a78bfa">$</tspan> ./closing-the-gap.sh</text>
+  <text x="1164" y="32" text-anchor="end" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="16" fill="#6b7280">62%</text>
+
+  <rect x="36" y="50" width="1128" height="10" rx="5" fill="#1f2937"/>
+  <rect x="36" y="50" width="699" height="10" rx="5" fill="url(#fillgrad)"/>
+  <g clip-path="url(#barClip)">
+    <rect x="-60" y="50" width="60" height="10" fill="#ffffff" opacity="0.35">
+      <animateTransform attributeName="transform" attributeType="XML" type="translate" values="0 0;819 0" dur="2.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="36" y="78" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="14" fill="#525a66">directing AI today &#8594; writing solo tomorrow</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg viewBox="0 0 1200 50" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="marqueeClip">
+      <rect x="0" y="0" width="1200" height="50" rx="10"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1200" height="50" rx="10" fill="#10141c"/>
+  <rect x="0.5" y="0.5" width="1199" height="49" rx="9.5" fill="none" stroke="#1f2937" stroke-width="1"/>
+  <g clip-path="url(#marqueeClip)">
+    <g>
+      <text x="0" y="31" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="18" fill="#7c8591" xml:space="preserve">REACT &#8226; PHP &#8226; JAVA &#8226; MYSQL &#8226; NODE.JS &#8226; EXPRESS &#8226; STRIPE &#8226; ESEWA &#8226; VERCEL &#8226; RENDER &#8226; TAILWIND &#8226; PYTHON &#8226;  </text>
+      <text x="1250" y="31" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="18" fill="#7c8591" xml:space="preserve">REACT &#8226; PHP &#8226; JAVA &#8226; MYSQL &#8226; NODE.JS &#8226; EXPRESS &#8226; STRIPE &#8226; ESEWA &#8226; VERCEL &#8226; RENDER &#8226; TAILWIND &#8226; PYTHON &#8226;  </text>
+      <animateTransform attributeName="transform" attributeType="XML" type="translate" from="0 0" to="-1250 0" dur="16s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
