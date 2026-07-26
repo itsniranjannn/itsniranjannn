@@ -87,9 +87,9 @@ Electronics storefront with **both** Stripe and eSewa payment integration — my
 </tr>
 </table>
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-<br/>
 
-## 🌐 Live & Hosted
+
+## 🌐 Live & Hosted  <img src="assets/live.svg" height="18" valign="middle" alt="live"/>
 
 <div align="center">
 
@@ -113,7 +113,7 @@ Electronics storefront with **both** Stripe and eSewa payment integration — my
 <td width="50%" valign="top">
 
 ### ⌨️ GoType
-**[typingmaster](https://github.com/itsniranjannn/typingmaster)**
+**[typingmaster](https://github.com/itsniranjannn/typingmaster)** · <img src="assets/live.svg" height="18" valign="middle" alt="live"/>
 
 Wanted to get better at typing, so I built a full typing platform — modes, daily challenges, badges, and live stats.
 
@@ -123,7 +123,7 @@ Wanted to get better at typing, so I built a full typing platform — modes, dai
 <td width="50%" valign="top">
 
 ### 📡 flexstream
-**[flexstream](https://github.com/itsniranjannn/flexstream)**
+**[flexstream](https://github.com/itsniranjannn/flexstream)** · <img src="assets/live.svg" height="18" valign="middle" alt="live"/>
 
 Real-time, proxy-based video streaming platform.
 
@@ -176,7 +176,7 @@ Browser extension to customize the new-tab page (Chrome/Brave).
 | [girlsclosetEcom](https://github.com/itsniranjannn/girlsclosetEcom) | E-commerce store with Stripe — an earlier, simpler build than HamroElectrostore | ![](https://img.shields.io/badge/-PHP-777BB4?style=flat-square) |
 
 
-</div>
+
 
 <br/>
 
@@ -192,7 +192,7 @@ My first two full projects — where I actually started. Kept public because pro
 
 <img src="assets/cd-stack.svg" width="100%" alt=""/>
 
-
+</div>
 
 <div align="center">
 
