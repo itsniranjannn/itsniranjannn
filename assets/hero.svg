@@ -30,7 +30,7 @@
   </rect>
 
   <!-- stat line -->
-  <text x="40" y="222" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="15" fill="#5b6472">loc: kathmandu   ·   repos: 17   ·   shipped to prod: 3</text>
+  <text x="40" y="222" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="15" fill="#5b6472">loc: kathmandu   ·   repos: 22   ·   shipped to prod: 6</text>
 
-  <text x="40" y="252" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="14" fill="#374151">stack: react · php · java · mysql</text>
+  <text x="40" y="252" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="14" fill="#374151">stack: react · flutter · kotlin · python · php · mysql</text>
 </svg>
